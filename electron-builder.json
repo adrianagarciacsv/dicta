@@ -1,11 +1,11 @@
 {
-  "appId": "com.gizmolabs.openwhispr",
+  "appId": "com.neon.dicta",
   "afterPack": "scripts/afterPack.js",
   "afterSign": "scripts/afterSign.js",
   "extraMetadata": {
     "windowsTrayIdentity": true
   },
-  "productName": "OpenWhispr",
+  "productName": "Dicta",
   "protocols": {
     "name": "OpenWhispr Protocol",
     "schemes": ["openwhispr"]
@@ -183,8 +183,8 @@
     "hardenedRuntime": true,
     "entitlements": "resources/mac/entitlements.mac.plist",
     "entitlementsInherit": "resources/mac/entitlements.mac.plist",
-    "identity": "Gizmo Labs Inc. (T832773L2J)",
-    "notarize": true,
+    "identity": "-",
+    "notarize": false,
     "extraResources": [
       {
         "from": "src/assets/Assets.car",
@@ -294,7 +294,7 @@
     "include": "resources/nsis/installer.nsh"
   },
   "dmg": {
-    "title": "OpenWhispr",
+    "title": "Dicta",
     "icon": "src/assets/icon.icns",
     "background": "resources/mac/dmg-background.png",
     "iconSize": 112,
@@ -319,8 +319,8 @@
   },
   "publish": {
     "provider": "github",
-    "owner": "OpenWhispr",
-    "repo": "openwhispr",
+    "owner": "adrianagarciacsv",
+    "repo": "dicta",
     "private": false,
     "releaseType": "draft"
   }

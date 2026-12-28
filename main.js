@@ -300,8 +300,8 @@ const quitSave = createQuitSave({
 });
 
 // Ensure macOS menus use the proper casing for the app name
-if (process.platform === "darwin" && app.getName() !== "OpenWhispr") {
-  app.setName("OpenWhispr");
+if (process.platform === "darwin" && app.getName() !== "Dicta") {
+  app.setName("Dicta");
 }
 
 // Add global error handling for uncaught exceptions

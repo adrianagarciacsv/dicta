@@ -102,6 +102,12 @@ export const RETIRED_DEFAULT_PROMPT_HASHES: ReadonlySet<string> = new Set([
   '550525e79c12aaa9a847458fc2fcdec8c2f2b2f226b3a7649a8772806d473dbb',
   //  3389ch 73a1d1af ru cleanupPrompt
   'caa4cb470101df0f494a2e323548aabe4bcc28318938ade7487f7d1507f6eb8e',
+  //  dicta en cleanupPrompt
+  'd11806c0a0ad17af8a9d87700b803af5225421983dc327c6f7d153aa86e22e60',
+  //  dicta es cleanupPrompt
+  'bddf0baba0b8e0a10ed0305254b154a738c4ff86297870da91441cd308e8dda5',
+  //  dicta fr cleanupPrompt
+  'e36144fba699e1bfa78c13bdcc0a0fe962f0bf70ca6b22add96aedf8c772866c',
 ]);
 
 // Hashes of the defaults currently shipped on mobile. Not used by the sweep;

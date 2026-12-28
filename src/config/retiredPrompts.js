@@ -104,6 +104,12 @@ export const RETIRED_DEFAULT_PROMPT_HASHES = new Set([
   "550525e79c12aaa9a847458fc2fcdec8c2f2b2f226b3a7649a8772806d473dbb",
   //  3389ch 73a1d1af ru cleanupPrompt
   "caa4cb470101df0f494a2e323548aabe4bcc28318938ade7487f7d1507f6eb8e",
+  //  2276ch dicta en cleanupPrompt
+  "d11806c0a0ad17af8a9d87700b803af5225421983dc327c6f7d153aa86e22e60",
+  //  1822ch dicta es cleanupPrompt
+  "bddf0baba0b8e0a10ed0305254b154a738c4ff86297870da91441cd308e8dda5",
+  //  1762ch dicta fr cleanupPrompt
+  "e36144fba699e1bfa78c13bdcc0a0fe962f0bf70ca6b22add96aedf8c772866c",
 ]);
 
 // Hashes of the defaults currently shipped, keyed by locale/bundle key. Not
@@ -116,13 +122,13 @@ export const CURRENT_DEFAULT_PROMPT_HASHES = {
   "de/cleanupPrompt": "d7059caf395093c80a48be3a114f958883bca27ca17aa611e5d0d7f7bf31c5e4",
   "de/fullPrompt": "9312644f8de56d874e0de9e18d610a3ed6afd0ca1b31411f02d021e012fee601",
   "de/translatePrompt": "818b9176518120cd7889726574b61026733ffb69768d3d00e417c28389e5875e",
-  "en/cleanupPrompt": "d11806c0a0ad17af8a9d87700b803af5225421983dc327c6f7d153aa86e22e60",
+  "en/cleanupPrompt": "7e1bb77716e971052574d6dfee75146d58d11c107bb3d55d10d192346d76f071",
   "en/fullPrompt": "9312644f8de56d874e0de9e18d610a3ed6afd0ca1b31411f02d021e012fee601",
   "en/translatePrompt": "2acf77e82671cfb27f56210461369cca96da52d68597dd825bb5f3cf7fd4cd47",
-  "es/cleanupPrompt": "bddf0baba0b8e0a10ed0305254b154a738c4ff86297870da91441cd308e8dda5",
+  "es/cleanupPrompt": "4171d32e250776b00aa5c9b69f6c156b83c2a1649abc3490273f3f5541238a99",
   "es/fullPrompt": "9312644f8de56d874e0de9e18d610a3ed6afd0ca1b31411f02d021e012fee601",
   "es/translatePrompt": "ebbe5a397e989bb3c1068e2fd186f27aa12a29150ed4d335734a9b9ff3c8c025",
-  "fr/cleanupPrompt": "e36144fba699e1bfa78c13bdcc0a0fe962f0bf70ca6b22add96aedf8c772866c",
+  "fr/cleanupPrompt": "c44f009a3a928b919d11a09de715508504a9442a9e604860803be2aa85b07430",
   "fr/fullPrompt": "9312644f8de56d874e0de9e18d610a3ed6afd0ca1b31411f02d021e012fee601",
   "fr/translatePrompt": "14d5e101c3258669c73fe4968ddbe749c65848b339a334392bcb43cd6acb772e",
   "it/cleanupPrompt": "9c0f907113df164cac9dd38b586de8c14cbdbb043dc1ffe93a9273b1acfc6fae",
